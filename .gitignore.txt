@@ -1,0 +1,10 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Compiled output
+out/
+target/
+
+# OS junk
+.DS_Store
